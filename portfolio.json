@@ -23,10 +23,10 @@
       { "label": "LinkedIn", "url": "https://www.linkedin.com/in/pranavanand101", "icon": "linkedin" },
       { "label": "GitHub", "url": "https://github.com/PA-101", "icon": "github" },
       { "label": "Email", "url": "mailto:pranavanand0329@gmail.com", "icon": "mail" },
-      { "label": "Resume", "url": "assets/resume/[PLACEHOLDER].pdf", "icon": "file" }
+      { "label": "Resume", "url": "[PLACEHOLDER].pdf", "icon": "file" }
     ],
     "media": [
-      { "type": "image", "src": "assets/profile/headshot.jpg", "alt": "Headshot of Pranav Anand", "role": "avatar" }
+      { "type": "image", "src": "headshot.jpg", "alt": "Headshot of Pranav Anand", "role": "avatar" }
     ]
   },
 
@@ -54,7 +54,7 @@
       "featured": true,
       "links": [],
       "media": [
-        { "type": "image", "src": "assets/graphics/cgi-coop.webp", "alt": "CGI graphic: Grow, innovate, and shape the future", "role": "gallery" }
+        { "type": "image", "src": "cgi-coop.webp", "alt": "CGI graphic: Grow, innovate, and shape the future", "role": "gallery" }
       ]
     },
     {
@@ -283,7 +283,7 @@
       "featured": true,
       "links": [{ "label": "Repo", "url": "https://github.com/PA-101/logo-for-robots" }],
       "media": [
-        { "type": "video", "src": "assets/projects/logo-for-robots-demo.mp4", "poster": "assets/projects/logo-for-robots-demo-poster.webp", "alt": "Logo for Robots walkthrough: writing programs and solving challenge levels", "role": "hero" }
+        { "type": "video", "src": "logo-for-robots-demo.mp4", "poster": "logo-for-robots-demo-poster.webp", "alt": "Logo for Robots walkthrough: writing programs and solving challenge levels", "role": "hero" }
       ]
     },
     {
@@ -298,8 +298,8 @@
       "tags": ["Robotics", "VEX IQ", "Mechanical Design", "Controls"],
       "links": [],
       "media": [
-        { "type": "image", "src": "assets/projects/budget-coach.webp", "alt": "Budget Coach VEX IQ launcher robot on a table-tennis table", "role": "hero" },
-        { "type": "video", "src": "assets/projects/budget-coach-demo.mp4", "poster": "assets/projects/budget-coach-demo-poster.webp", "alt": "Budget Coach launching a ball", "role": "gallery" }
+        { "type": "image", "src": "budget-coach.webp", "alt": "Budget Coach VEX IQ launcher robot on a table-tennis table", "role": "hero" },
+        { "type": "video", "src": "budget-coach-demo.mp4", "poster": "budget-coach-demo-poster.webp", "alt": "Budget Coach launching a ball", "role": "gallery" }
       ]
     },
     {
@@ -328,8 +328,8 @@
       "featured": true,
       "links": [],
       "media": [
-        { "type": "video", "src": "assets/projects/cld-plotter-demo.mp4", "poster": "assets/projects/cld-plotter-demo-poster.webp", "alt": "CLD plotter drawing a continuous line from joystick input", "role": "hero" },
-        { "type": "image", "src": "assets/projects/cld-plotter.webp", "alt": "CLD plotter frame with green 3D-printed parts, stepper motors and wiring", "role": "gallery" }
+        { "type": "video", "src": "cld-plotter-demo.mp4", "poster": "cld-plotter-demo-poster.webp", "alt": "CLD plotter drawing a continuous line from joystick input", "role": "hero" },
+        { "type": "image", "src": "cld-plotter.webp", "alt": "CLD plotter frame with green 3D-printed parts, stepper motors and wiring", "role": "gallery" }
       ]
     },
     {
@@ -369,8 +369,8 @@
       "featured": true,
       "links": [],
       "media": [
-        { "type": "video", "src": "assets/projects/phantombot-demo.mp4", "poster": "assets/projects/phantombot-demo-poster.webp", "alt": "PhantomBot demo: the robot car responding to spoken commands", "role": "hero" },
-        { "type": "image", "src": "assets/projects/phantombot.webp", "alt": "PhantomBot logo", "role": "gallery" }
+        { "type": "video", "src": "phantombot-demo.mp4", "poster": "phantombot-demo-poster.webp", "alt": "PhantomBot demo: the robot car responding to spoken commands", "role": "hero" },
+        { "type": "image", "src": "phantombot.webp", "alt": "PhantomBot logo", "role": "gallery" }
       ]
     },
     {
@@ -394,8 +394,8 @@
       "tags": ["CAD", "Autodesk Inventor", "3D Printing", "Mechanical Design"],
       "links": [],
       "media": [
-        { "type": "video", "src": "assets/projects/kinetipillar-demo.mp4", "poster": "assets/projects/kinetipillar-demo-poster.webp", "alt": "Rendered animation of the KinetiPillar cam mechanism", "role": "hero" },
-        { "type": "image", "src": "assets/projects/kinetipillar.webp", "alt": "KinetiPillar caterpillar artwork", "role": "gallery" }
+        { "type": "video", "src": "kinetipillar-demo.mp4", "poster": "kinetipillar-demo-poster.webp", "alt": "Rendered animation of the KinetiPillar cam mechanism", "role": "hero" },
+        { "type": "image", "src": "kinetipillar.webp", "alt": "KinetiPillar caterpillar artwork", "role": "gallery" }
       ]
     },
     {
@@ -409,7 +409,7 @@
       "tags": ["Swift", "Mobile", "Hackathon", "Healthcare"],
       "links": [],
       "media": [
-        { "type": "image", "src": "assets/projects/healthsphere.webp", "alt": "HealthSphere app logo", "role": "hero" }
+        { "type": "image", "src": "healthsphere.webp", "alt": "HealthSphere app logo", "role": "hero" }
       ]
     },
     {
@@ -425,7 +425,7 @@
       "featured": true,
       "links": [],
       "media": [
-        { "type": "video", "src": "assets/projects/growtronix-demo.mp4", "poster": "assets/projects/growtronix-demo-poster.webp", "alt": "Growtronix greenhouse demo video", "role": "hero" }
+        { "type": "video", "src": "growtronix-demo.mp4", "poster": "growtronix-demo-poster.webp", "alt": "Growtronix greenhouse demo video", "role": "hero" }
       ]
     },
 
@@ -441,7 +441,7 @@
       "featured": true,
       "links": [],
       "media": [
-        { "type": "image", "src": "assets/certificates/dcla-2026.webp", "alt": "Digital Citizenship Leadership Award certificate of achievement", "role": "certificate" }
+        { "type": "image", "src": "dcla-2026.webp", "alt": "Digital Citizenship Leadership Award certificate of achievement", "role": "certificate" }
       ]
     },
     {
@@ -455,7 +455,7 @@
       "tags": ["Hackathon", "Simulation"],
       "links": [{ "label": "OmniCart repo", "url": "https://github.com/PA-101/BHS-Subsystem" }],
       "media": [
-        { "type": "image", "src": "assets/certificates/ideas-clinic-airport-challenge-2026.webp", "alt": "Certificate of completion, 2026 IDEAs Clinic Airport Innovation Challenge", "role": "certificate" }
+        { "type": "image", "src": "ideas-clinic-airport-challenge-2026.webp", "alt": "Certificate of completion, 2026 IDEAs Clinic Airport Innovation Challenge", "role": "certificate" }
       ]
     },
     {
@@ -470,7 +470,7 @@
       "featured": true,
       "links": [],
       "media": [
-        { "type": "image", "src": "assets/certificates/caypt-2026-silver.webp", "alt": "CAYPT 2026 certificate of achievement, silver award", "role": "certificate" }
+        { "type": "image", "src": "caypt-2026-silver.webp", "alt": "CAYPT 2026 certificate of achievement, silver award", "role": "certificate" }
       ]
     },
     {
@@ -484,7 +484,7 @@
       "tags": ["Community", "Environment"],
       "links": [],
       "media": [
-        { "type": "image", "src": "assets/certificates/ontario-volunteer-service-award-2025.webp", "alt": "2025 Ontario Volunteer Service Award certificate", "role": "certificate" }
+        { "type": "image", "src": "ontario-volunteer-service-award-2025.webp", "alt": "2025 Ontario Volunteer Service Award certificate", "role": "certificate" }
       ]
     },
     {
@@ -499,7 +499,7 @@
       "featured": true,
       "links": [],
       "media": [
-        { "type": "image", "src": "assets/certificates/scholarly-viewpoint-2025-first.webp", "alt": "First-place certificate, 2025 STEM Fellowship Scholarly Viewpoint Challenge", "role": "certificate" }
+        { "type": "image", "src": "scholarly-viewpoint-2025-first.webp", "alt": "First-place certificate, 2025 STEM Fellowship Scholarly Viewpoint Challenge", "role": "certificate" }
       ]
     },
     {
@@ -513,7 +513,7 @@
       "tags": ["Machine Learning", "Python"],
       "links": [{ "label": "Verify", "url": "https://coursera.org/verify/TKBUOLPC1EDQ" }],
       "media": [
-        { "type": "image", "src": "assets/certificates/coursera-supervised-ml.webp", "alt": "Coursera certificate: Supervised Machine Learning: Regression and Classification", "role": "certificate" }
+        { "type": "image", "src": "coursera-supervised-ml.webp", "alt": "Coursera certificate: Supervised Machine Learning: Regression and Classification", "role": "certificate" }
       ]
     },
     {
@@ -527,7 +527,7 @@
       "tags": ["Python", "Data Science"],
       "links": [{ "label": "Verify", "url": "https://coursera.org/verify/56ANE2XQ8FXA" }],
       "media": [
-        { "type": "image", "src": "assets/certificates/coursera-packt-numpy-pandas.webp", "alt": "Coursera certificate: NumPy, Matplotlib & Pandas: Data Science Prerequisites", "role": "certificate" }
+        { "type": "image", "src": "coursera-packt-numpy-pandas.webp", "alt": "Coursera certificate: NumPy, Matplotlib & Pandas: Data Science Prerequisites", "role": "certificate" }
       ]
     },
     {
@@ -541,7 +541,7 @@
       "tags": ["Chemistry"],
       "links": [],
       "media": [
-        { "type": "image", "src": "assets/certificates/organic-chemistry-course.webp", "alt": "Certificate of completion for the Atomic Adventures course", "role": "certificate" }
+        { "type": "image", "src": "organic-chemistry-course.webp", "alt": "Certificate of completion for the Atomic Adventures course", "role": "certificate" }
       ]
     },
     {

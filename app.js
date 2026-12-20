@@ -15,7 +15,7 @@
      Config + constants
      ------------------------------------------------------------------------ */
   const CONFIG = {
-    dataUrl: 'data/portfolio.json',
+    dataUrl: 'portfolio.json',
     placeholderToken: '[PLACEHOLDER]',
     tabs: ['about', 'projects', 'certifications', 'experience'],
     defaultTab: 'about',
