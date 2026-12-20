@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO: app.js also updates title/description from data/portfolio.json -->
+  <title>Pranav Anand | Mechatronics Engineering @ UWaterloo</title>
+  <meta name="description" content="Portfolio of Pranav Anand, a Mechatronics Engineering student at the University of Waterloo building toward AI-powered robots that work in the real world." />
+  <meta name="author" content="Pranav Anand" />
+  <meta name="keywords" content="Pranav Anand, Mechatronics Engineering, University of Waterloo, robotics, machine learning, autonomous systems, co-op" />
+  <meta name="theme-color" content="#0a0c0f" />
+  <!-- [PLACEHOLDER] Replace with your GitHub Pages URL once live, e.g. https://USERNAME.github.io/ -->
+  <!-- <link rel="canonical" href="https://USERNAME.github.io/" /> -->
+
+  <!-- Open Graph / social previews -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Pranav Anand | Mechatronics Engineering @ UWaterloo" />
+  <meta property="og:description" content="AI + robotics. Projects, awards, and experience from a UWaterloo Mechatronics Engineering student." />
+  <!-- [PLACEHOLDER] <meta property="og:image" content="https://USERNAME.github.io/assets/profile/headshot.jpg" /> -->
+  <meta name="twitter:card" content="summary" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Pranav Anand",
+    "jobTitle": "Mechatronics Engineering Student",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Waterloo" },
+    "knowsAbout": ["Robotics", "Machine Learning", "Autonomous Systems", "Embedded Systems"]
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a0c0f'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='30' fill='%23d4ff3a'>PA</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Apply saved theme before paint to avoid a flash -->
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#about" aria-label="Pranav Anand, home">
+        <span class="brand-mark" aria-hidden="true">PA</span>
+        <span class="brand-name" data-bind="name">Pranav Anand</span>
+      </a>
+
+      <nav class="tabs" role="tablist" aria-label="Portfolio sections">
+        <button class="tab" role="tab" id="tab-about" aria-controls="panel-about" aria-selected="true" tabindex="0" data-tab="about">About</button>
+        <button class="tab" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1" data-tab="projects">Projects</button>
+        <button class="tab" role="tab" id="tab-certifications" aria-controls="panel-certifications" aria-selected="false" tabindex="-1" data-tab="certifications">Awards</button>
+        <button class="tab" role="tab" id="tab-experience" aria-controls="panel-experience" aria-selected="false" tabindex="-1" data-tab="experience">Experience</button>
+        <span class="tab-indicator" aria-hidden="true"></span>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1.5 12h3M19.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ABOUT -->
+    <section class="panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" tabindex="0">
+      <div class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-avatar" data-slot="avatar"></div>
+        <div class="hero-text">
+          <p class="eyebrow mono" data-bind="location"></p>
+          <h1 class="hero-name" data-bind="name">Pranav Anand</h1>
+          <p class="hero-headline" data-bind="headline"></p>
+          <p class="hero-summary" data-bind="summary"></p>
+          <div class="quick-links" data-slot="links"></div>
+        </div>
+      </div>
+
+      <div class="status-row" data-slot="status"></div>
+
+      <div class="about-grid">
+        <section class="card-block" aria-labelledby="edu-heading">
+          <h2 class="block-title" id="edu-heading"><span class="mono idx">01</span> Education</h2>
+          <div data-slot="education"></div>
+        </section>
+
+        <section class="card-block" aria-labelledby="skills-heading">
+          <h2 class="block-title" id="skills-heading"><span class="mono idx">02</span> Skills</h2>
+          <div class="skills" data-slot="skills"></div>
+        </section>
+      </div>
+
+      <section class="card-block" aria-labelledby="hl-heading">
+        <h2 class="block-title" id="hl-heading"><span class="mono idx">03</span> Highlights</h2>
+        <div class="highlights" data-slot="highlights"></div>
+      </section>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="0" hidden>
+      <header class="panel-head">
+        <h2>Projects &amp; Products</h2>
+        <p class="muted">Hardware, firmware, software, and research builds.</p>
+      </header>
+      <div class="filters" role="group" aria-label="Filter projects by tag" data-slot="filters"></div>
+      <p class="sr-only" aria-live="polite" data-slot="filter-status"></p>
+      <div class="card-grid" data-slot="projects"></div>
+    </section>
+
+    <!-- CERTIFICATIONS & AWARDS -->
+    <section class="panel" id="panel-certifications" role="tabpanel" aria-labelledby="tab-certifications" tabindex="0" hidden>
+      <header class="panel-head">
+        <h2>Certifications &amp; Awards</h2>
+        <p class="muted">Competitions, recognitions, and completed coursework.</p>
+      </header>
+      <div class="cert-grid" data-slot="certifications"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" tabindex="0" hidden>
+      <header class="panel-head">
+        <h2>Experience &amp; Timeline</h2>
+        <p class="muted">Work, leadership, and volunteering, newest first.</p>
+      </header>
+      <div class="filters" role="group" aria-label="Filter timeline by category" data-slot="timeline-filters"></div>
+      <ol class="timeline" data-slot="experience"></ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="mono">© <span data-bind="year"></span> <span data-bind="name">Pranav Anand</span> · Built with HTML, CSS &amp; vanilla JS</p>
+  </footer>
+
+  <!-- Accessible lightbox for certificate images and graphics -->
+  <dialog class="lightbox" aria-labelledby="lightbox-caption">
+    <button class="lightbox-close" type="button" aria-label="Close preview">×</button>
+    <figure>
+      <div class="lightbox-media"></div>
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </dialog>
+
+  <noscript><p class="noscript">This portfolio needs JavaScript to load its content.</p></noscript>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
