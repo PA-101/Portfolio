@@ -1,0 +1,345 @@
+{
+  "meta": {
+    "siteTitle": "Pranav Anand | Mechatronics Engineering @ UWaterloo",
+    "description": "Portfolio of Pranav Anand, a Mechatronics Engineering student at the University of Waterloo building toward AI-powered robots that work in the real world.",
+    "showPlaceholders": false,
+    "validateMedia": true,
+    "highlightCount": 3,
+    "maxVisibleFilters": 8
+  },
+
+  "profile": {
+    "name": "Pranav Anand",
+    "headline": "Mechatronics Engineering @ UWaterloo | Incoming AI Developer Co-op @ CGI | AI & Robotics",
+    "location": "Ontario, Canada",
+    "summary": "I'm a Mechatronics Engineering student at the University of Waterloo, working toward one goal: putting AI into robots that work in the real world.",
+    "status": [
+      { "label": "Winter 2027", "text": "Joining CGI as an AI & Automation Developer co-op (Jan–Apr 2027)" },
+      { "label": "Seeking", "text": "Fall 2027 co-op roles in robotics, autonomy, or applied ML" }
+    ],
+    "languages": ["Python", "C++", "Java", "C#"],
+    "interests": ["Machine learning", "Robotics", "Autonomous systems"],
+    "links": [
+      { "label": "LinkedIn", "url": "[PLACEHOLDER]", "icon": "linkedin" },
+      { "label": "GitHub", "url": "[PLACEHOLDER]", "icon": "github" },
+      { "label": "Email", "url": "[PLACEHOLDER]", "icon": "mail" },
+      { "label": "Resume", "url": "assets/resume/[PLACEHOLDER].pdf", "icon": "file" }
+    ],
+    "media": [
+      { "type": "image", "src": "assets/profile/headshot.jpg", "alt": "Headshot of Pranav Anand", "role": "avatar" }
+    ]
+  },
+
+  "skills": [
+    { "domain": "Programming", "items": ["Python", "C++", "Java", "C#", "Swift", "JSON", "Three.js", "Scratch"] },
+    { "domain": "AI & Data", "items": ["Machine Learning", "Linear Regression", "NumPy", "Pandas", "Matplotlib", "Process Automation"] },
+    { "domain": "Hardware & Embedded", "items": ["Arduino IDE", "Electronics", "3D Printing", "Lab Design", "Measurements"] },
+    { "domain": "CAD & 3D", "items": ["Computer-Aided Design (CAD)", "Autodesk Inventor", "Revit", "Blender", "3D Modeling"] },
+    { "domain": "Media & Design", "items": ["Adobe Photoshop", "Video Editing", "Layout Design", "Digital Marketing"] },
+    { "domain": "Research & Leadership", "items": ["Research Skills", "Scientific Writing", "Public Speaking", "Team Leadership", "Project Planning", "Tutoring"] }
+  ],
+
+  "entries": [
+    {
+      "id": "cgi-coop-2027",
+      "type": "experience",
+      "category": "work",
+      "title": "AI & Automation Developer (Co-op)",
+      "org": "CGI",
+      "start": "2027-01",
+      "end": "2027-04",
+      "status": "upcoming",
+      "description": "Incoming co-op for the Winter 2027 term: my first co-op work term as a UWaterloo Mechatronics Engineering student.",
+      "tags": ["AI", "Automation", "Co-op"],
+      "featured": true,
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "powered-by-arc",
+      "type": "experience",
+      "category": "work",
+      "title": "Administrative Assistant",
+      "org": "Powered By ARC",
+      "start": "2025-08",
+      "end": "2025-08",
+      "description": "[PLACEHOLDER]",
+      "tags": [],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "basl-marketing",
+      "type": "experience",
+      "category": "work",
+      "title": "Marketing Specialist",
+      "org": "BASL Inc",
+      "location": "Oakville, Ontario",
+      "start": "2025-07",
+      "end": "2025-07",
+      "description": "Automated brochure, flyer, and video creation using AI and Creatomate. Refined designs and scripts to streamline content production and improve visual quality.",
+      "tags": ["AI", "Automation", "Creatomate", "Marketing"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "stem-fellowship-chapter-head",
+      "type": "experience",
+      "category": "leadership",
+      "title": "Chapter Head",
+      "org": "STEM Fellowship (Abbey Park High School)",
+      "start": "2025-09",
+      "end": "2026-06",
+      "description": "Led the school's STEM Fellowship chapter: promoted STEM initiatives, raised awareness of upcoming events, and relayed information between the local chapter and the broader network.",
+      "tags": ["Leadership", "STEM Outreach"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "bettermind-labs",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "AI Ambassador / Marketer",
+      "org": "BetterMind Labs",
+      "start": "2025-05",
+      "end": "2025-09",
+      "description": "[PLACEHOLDER]",
+      "tags": ["AI", "Marketing"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "burlingtongreen",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "Youth Environmental Activist",
+      "org": "BurlingtonGreen Environmental Association",
+      "start": "2022-07",
+      "end": "2025-09",
+      "description": "Recognized by the Premier of Ontario for three consecutive years of environmental activism and community outreach. Produced digital content with advocacy groups and secured organizational funding through community pitches.",
+      "tags": ["Environment", "Community", "Fundraising"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "hamilton-fringe",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "Sales / Escort / Promotional Volunteer",
+      "org": "Hamilton Fringe Festival",
+      "start": "2023-07",
+      "end": "2024-08",
+      "description": "[PLACEHOLDER]",
+      "tags": ["Arts & Culture"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "greenpeace",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "Event Logistics Coordinator Volunteer",
+      "org": "Greenpeace",
+      "start": "2022-07",
+      "end": "2022-12",
+      "description": "[PLACEHOLDER]",
+      "tags": ["Environment", "Logistics"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "abbey-park-play-reviewer",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "Play Reviewer",
+      "org": "Abbey Park High School",
+      "start": "2022-12",
+      "end": "2022-12",
+      "description": "Wrote a review of the play Clue (Jonathan Lynn and Sandy Rustin), analyzing how acting, set design, and lighting combine into an immersive production, with attention to timing, character development, and visual storytelling.",
+      "tags": ["Writing"],
+      "links": [],
+      "media": []
+    },
+
+    {
+      "id": "uwaterloo-mte",
+      "type": "education",
+      "title": "Bachelor of Applied Science, Mechatronics Engineering",
+      "org": "University of Waterloo",
+      "start": "2026-09",
+      "end": "2031-04",
+      "description": "Co-op program.",
+      "highlights": ["[PLACEHOLDER] Relevant coursework"],
+      "tags": ["Mechatronics", "Co-op"],
+      "featured": true,
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "abbey-park-hs",
+      "type": "education",
+      "title": "High School Diploma (OSSD), ICT SHSM",
+      "org": "Abbey Park High School",
+      "start": "2022-09",
+      "end": "2026-06",
+      "description": "Completed the OSSD with an Information and Communications Technology Specialist High Skills Major.",
+      "highlights": ["Physics Club (Executive)", "STEM Fellowship (Chapter Head)", "Engineering Club", "Computer Science Club", "Math Society", "Tutoring Club", "LLCC Club"],
+      "tags": [],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "spirit-of-math",
+      "type": "education",
+      "title": "Math Enrichment Program",
+      "org": "Spirit of Math Schools",
+      "start": "2017-09",
+      "end": "2025-06",
+      "description": "After-school enrichment program of advanced math classes focused on problem-solving, collaboration, and critical thinking.",
+      "highlights": [],
+      "tags": [],
+      "links": [],
+      "media": []
+    },
+
+    {
+      "id": "cld-plotter",
+      "type": "project",
+      "title": "Continuous Line Drawing (CLD) Plotter",
+      "start": "2026-05",
+      "end": "2026-06",
+      "description": "Dual-axis, joystick-driven plotter on an Arduino Uno, with split horizontal/vertical planes to distribute weight and half-step stepper control tuned for smooth, stall-free motion.",
+      "details": "The CLD plotter is a dual-axis device that converts joystick signals into motion. It is split into two planes, one for horizontal motion and one for vertical movement on the bottom bed, which distributes the weight of the device. On the firmware side, an Arduino Uno reads the joystick voltages with a dead-zone threshold of 250 to 650 so the machine doesn't drift when idle. For motion, the sketch uses an eight-step half-stepping algorithm with a 3 ms delay between steps to hit optimal torque while pulling the strings smoothly without stalling the steppers.",
+      "tags": ["Embedded", "Arduino", "Stepper Motors", "Firmware", "Robotics"],
+      "featured": true,
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "utsri-hydro-turbine",
+      "type": "project",
+      "title": "Storm-Drain Archimedes-Screw Hydro-Turbine",
+      "org": "UTSRI (University of Toronto Student Research Initiative)",
+      "start": "2025-11",
+      "end": "2025-11",
+      "description": "Prototyped an Archimedes-screw turbine that harvests energy from urban storm-drain runoff without compromising drainage, using a downstream mount and an integrated filtration module.",
+      "details": "Designed an Archimedes-screw hydro-turbine for urban storm drains, focused on generating power from floodwater without compromising drainage. Engineered a downstream mounting configuration paired with an integrated filtration module to prevent debris buildup and keep water flowing during heavy storms. The prototype demonstrated a decentralized way to harvest kinetic energy from urban runoff while keeping the infrastructure reliable and flood-proof.",
+      "tags": ["Research", "Mechanical Design", "Renewable Energy"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "phantombot",
+      "type": "project",
+      "title": "PhantomBot",
+      "start": "2025-05",
+      "end": "2025-06",
+      "description": "A voice-controlled RC car: replaced the joystick with voice commands plus a synonym library, so the car responds to intent (\"accelerate\", \"bolt\", \"scoot\") rather than exact keywords.",
+      "details": "PhantomBot reimagines the remote-controlled car. The joystick is replaced with voice-command control, supercharged with a synonym-library integration so it doesn't just follow fixed orders, it understands intent. Whether you say \"accelerate\", \"bolt\", or \"scoot\", PhantomBot interprets the command and moves.",
+      "tags": ["Robotics", "Voice Control", "NLP"],
+      "featured": true,
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "kinetipillar",
+      "type": "project",
+      "title": "KinetiPillar",
+      "start": "2025-01",
+      "end": "2025-02",
+      "description": "A cam-driven kinetic model designed in Autodesk Inventor, using cams, control rods, and careful unit conversions, finished as a 3D-printable model with a glossy rendered texture.",
+      "tags": ["CAD", "Autodesk Inventor", "3D Printing", "Mechanical Design"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "healthsphere",
+      "type": "project",
+      "title": "HealthSphere",
+      "org": "HackTheRidge",
+      "start": "2024-12",
+      "end": "2024-12",
+      "description": "Built a medical app for global healthcare accessibility in Swift with a team of 4 at the HackTheRidge hackathon.",
+      "tags": ["Swift", "Mobile", "Hackathon", "Healthcare"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "growtronix",
+      "type": "project",
+      "title": "Growtronix",
+      "org": "Abbey Park Machine Challenge (APMC)",
+      "award": "1st Place, Hardware",
+      "start": "2024-02",
+      "end": "2024-03",
+      "description": "Closed-loop automated greenhouse: signal processing turns soil-moisture readings into servo-driven, demand-based watering. Won 1st place in the hardware category at APMC.",
+      "tags": ["Embedded", "Sensors", "Signal Processing", "Automation", "Hardware"],
+      "featured": true,
+      "links": [],
+      "media": []
+    },
+
+    {
+      "id": "dcla-2026",
+      "type": "certification",
+      "kind": "award",
+      "title": "Digital Citizenship Leadership Award (DCLA)",
+      "issuer": "[PLACEHOLDER]",
+      "date": "2026-09",
+      "description": "National recognition for leadership in digital citizenship, ethical tech innovation, and community impact, under the Honourary Patronage of the Lieutenant Governors of Ontario and Alberta.",
+      "tags": ["Leadership", "Ethics"],
+      "links": [{ "label": "Verify", "url": "[PLACEHOLDER]" }],
+      "media": []
+    },
+    {
+      "id": "caypt-silver",
+      "type": "certification",
+      "kind": "award",
+      "title": "Silver Medalist",
+      "issuer": "Canadian Association for Young Physicists (CAYPT)",
+      "date": "2026-01",
+      "description": "Competed on a five-member team in a national physics tournament, focused on theoretical modelling and experimental validation of complex physical phenomena.",
+      "tags": ["Physics", "Teamwork"],
+      "featured": true,
+      "links": [{ "label": "Verify", "url": "[PLACEHOLDER]" }],
+      "media": []
+    },
+    {
+      "id": "stem-viewpoint-1st",
+      "type": "certification",
+      "kind": "award",
+      "title": "National STEM Scholarly Viewpoint Challenge: 1st Place",
+      "issuer": "[PLACEHOLDER]",
+      "date": "2025-08",
+      "description": "First place nationally for research proposing autonomous laboratories to accelerate materials-science discovery. Peer-reviewed by lead researchers; publication pending.",
+      "tags": ["Research", "Autonomous Labs", "Materials Science"],
+      "featured": true,
+      "links": [{ "label": "Verify", "url": "[PLACEHOLDER]" }],
+      "media": []
+    },
+    {
+      "id": "ai-ml-specializations",
+      "type": "certification",
+      "kind": "certification",
+      "title": "AI & Machine Learning Specializations",
+      "issuer": "[PLACEHOLDER]",
+      "date": "2025-08",
+      "description": "Completed 2 self-directed specializations in machine learning theory and implementation, building predictive models and classification filters with NumPy, Pandas, and Matplotlib.",
+      "tags": ["Machine Learning", "Python"],
+      "links": [{ "label": "Verify", "url": "[PLACEHOLDER]" }],
+      "media": []
+    },
+    {
+      "id": "uoft-organic-chem",
+      "type": "certification",
+      "kind": "course",
+      "title": "Organic Chemistry (University-Level Course)",
+      "issuer": "University of Toronto · STEM Fellowship",
+      "date": "2025-08",
+      "description": "Advanced university-level course on molecular structure, hybridization, and resonance.",
+      "tags": ["Chemistry"],
+      "links": [{ "label": "Verify", "url": "[PLACEHOLDER]" }],
+      "media": []
+    }
+  ]
+}
