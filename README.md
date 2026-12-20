@@ -18,6 +18,8 @@ portfolio-site/
 └── .gitignore            Keeps raw LinkedIn exports and heavy media out of Git
 ```
 
+**Site URL (once Pages is on):** <https://pa-101.github.io/Portfolio/> (repo `PA-101/Portfolio`, Pages from `main` / root).
+
 **Preview locally:** browsers won't load the JSON if you double-click `index.html`. From this folder, run `python -m http.server 8000` and open <http://localhost:8000>. (The VS Code "Live Server" extension works too.) Open DevTools → Console to see data warnings.
 
 ---
@@ -38,6 +40,8 @@ portfolio-site/
 - raw and heavy media: `*.mov`, `*.mkv`, `*.avi`, `*.psd`, CAD source files, and any `raw/` or `originals/` subfolder under `assets/`.
 
 In GitHub Desktop's **Changes** list you should only see `index.html`, `css/`, `js/`, `data/`, `assets/`, `README.md`, `media_review.md`, and `.gitignore`. If you see a `.csv`, stop and remove it before committing.
+
+> **Uploading through github.com instead of GitHub Desktop?** The web uploader skips hidden files like `.gitignore` and caps each file at 25 MB. All videos here are already under 10 MB, but GitHub Desktop is still the safer route.
 
 ### 3. Push and turn on Pages
 1. Write a summary (e.g. `Initial portfolio`) → **Commit to main** → **Publish repository**.

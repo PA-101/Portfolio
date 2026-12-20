@@ -1,0 +1,597 @@
+{
+  "meta": {
+    "siteTitle": "Pranav Anand | Mechatronics Engineering @ UWaterloo",
+    "description": "Portfolio of Pranav Anand, a Mechatronics Engineering student at the University of Waterloo building toward AI-powered robots that work in the real world.",
+    "showPlaceholders": false,
+    "validateMedia": true,
+    "highlightCount": 3,
+    "maxVisibleFilters": 8
+  },
+
+  "profile": {
+    "name": "Pranav Anand",
+    "headline": "Mechatronics Engineering @ UWaterloo | Incoming AI Developer Co-op @ CGI | AI & Robotics",
+    "location": "Ontario, Canada",
+    "summary": "I'm a Mechatronics Engineering student at the University of Waterloo, working toward one goal: putting AI into robots that work in the real world.",
+    "status": [
+      { "label": "Winter 2027", "text": "Joining CGI as an AI Developer co-op (Jan–Apr 2027)" },
+      { "label": "Seeking", "text": "Fall 2027 co-op roles in robotics, autonomy, or applied ML" }
+    ],
+    "languages": ["Python", "C++", "Java", "C#"],
+    "interests": ["Machine learning", "Robotics", "Autonomous systems"],
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/pranavanand101", "icon": "linkedin" },
+      { "label": "GitHub", "url": "https://github.com/PA-101", "icon": "github" },
+      { "label": "Email", "url": "mailto:pranavanand0329@gmail.com", "icon": "mail" },
+      { "label": "Resume", "url": "assets/resume/[PLACEHOLDER].pdf", "icon": "file" }
+    ],
+    "media": [
+      { "type": "image", "src": "assets/profile/headshot.jpg", "alt": "Headshot of Pranav Anand", "role": "avatar" }
+    ]
+  },
+
+  "skills": [
+    { "domain": "Programming", "items": ["Python", "C++", "Java", "C#", "Swift", "JSON", "Three.js", "Streamlit", "Pygame"] },
+    { "domain": "AI & Data", "items": ["Supervised ML (Regression & Classification)", "NumPy", "Pandas", "Matplotlib", "SciPy", "Ollama", "AI-Assisted Development (Kiro)", "Process Automation"] },
+    { "domain": "Hardware & Embedded", "items": ["Arduino", "Raspberry Pi", "Stepper Motor Control (L293D H-Bridge)", "VEX IQ", "Electronics", "3D Printing"] },
+    { "domain": "CAD & Design", "items": ["Autodesk Inventor", "SolidWorks", "AutoCAD", "GD&T", "Finite Element Analysis (FEA)", "Revit", "Blender"] },
+    { "domain": "Media & Design", "items": ["Adobe Photoshop", "Canva", "Video Editing", "Layout Design", "Creatomate"] },
+    { "domain": "Research & Leadership", "items": ["Scientific Writing", "Research Skills", "Public Speaking", "Team Leadership", "Mentoring", "Project Planning"] }
+  ],
+
+  "entries": [
+    {
+      "id": "cgi-coop-2027",
+      "type": "experience",
+      "category": "work",
+      "title": "AI Developer (Co-op)",
+      "org": "CGI",
+      "start": "2027-01",
+      "end": "2027-04",
+      "status": "upcoming",
+      "description": "Incoming co-op for the Winter 2027 term: my first co-op work term as a UWaterloo Mechatronics Engineering student.",
+      "tags": ["AI", "Co-op"],
+      "featured": true,
+      "links": [],
+      "media": [
+        { "type": "image", "src": "assets/graphics/cgi-coop.webp", "alt": "CGI graphic: Grow, innovate, and shape the future", "role": "gallery" }
+      ]
+    },
+    {
+      "id": "powered-by-arc",
+      "type": "experience",
+      "category": "work",
+      "title": "Administrative Assistant",
+      "org": "PoweredByARC",
+      "start": "2025-07",
+      "end": "2025-08",
+      "description": "Promoted from a previous co-op role. Researched high-value celebrity partnership opportunities and used AI tools to build tailored, interactive portfolio sites for executive pitches. Designed and deployed public-facing web pages within the PoweredByARC ecosystem, organized 70+ Canva templates, documented 50+ visual and design bugs for the dev team, and moved over 200 pre-written blog articles to the new platform.",
+      "tags": ["Web", "AI Tools", "QA", "Canva"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "basl-marketing",
+      "type": "experience",
+      "category": "work",
+      "title": "Automation Marketer",
+      "org": "BASL Inc.",
+      "location": "Oakville, Ontario",
+      "start": "2025-07",
+      "end": "2025-07",
+      "description": "Automated 50+ brochures, 100+ flyers, and 30+ videos using AI and Creatomate, and built rule-based systems for content accuracy and AI prompt optimization.",
+      "tags": ["AI", "Automation", "Creatomate"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "stem-fellowship-chapter-head",
+      "type": "experience",
+      "category": "leadership",
+      "title": "Founder & Chapter President",
+      "org": "STEM Fellowship (Abbey Park High School)",
+      "start": "2025-09",
+      "end": "2026-06",
+      "description": "Founded and led a 25-member chapter with weekly STEM workshops and events on topics like AI bias and nuclear fission & fusion. Mobilized 15+ students into STEM Fellowship programs (10+ in the High School Big Data Challenge, 5+ in the Scholarly Viewpoint Challenge) and partnered with the Physics Club and Computer Engineering Club on interdisciplinary programming. Recognized with the Digital Citizenship Leadership Award.",
+      "tags": ["Leadership", "STEM Outreach", "Event Planning"],
+      "featured": true,
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "physics-club-executive",
+      "type": "experience",
+      "category": "leadership",
+      "title": "Physics Club Executive & Peer Mentor",
+      "org": "Abbey Park High School",
+      "start": "2022-09",
+      "end": "2026-06",
+      "description": "Mentored 25 peers in physics, math, and computer science, and coordinated competitions and outreach, including the Canadian Young Physicists' Tournament (CAYPT), growing school-wide participation by 5 members.",
+      "tags": ["Mentoring", "Physics", "Competitions"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "ethics-bowl-2026",
+      "type": "experience",
+      "category": "extracurricular",
+      "title": "Participant, Regional Qualifiers",
+      "org": "Ethics Bowl Canada",
+      "start": "2026-02",
+      "end": "2026-02",
+      "description": "Competed in the Ethics Bowl Canada regional qualifiers.",
+      "tags": ["Ethics", "Debate"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "project-bloom",
+      "type": "experience",
+      "category": "leadership",
+      "title": "Head of Education",
+      "org": "Project Bloom",
+      "start": "2025-01",
+      "end": "2025-06",
+      "description": "[PLACEHOLDER]",
+      "tags": ["Leadership", "Education"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "bettermind-labs",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "AI Ambassador / Marketer",
+      "org": "BetterMind Labs",
+      "start": "2025-05",
+      "end": "2025-09",
+      "description": "[PLACEHOLDER]",
+      "tags": ["AI", "Marketing"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "youth-dream-canada",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "Tutor",
+      "org": "Youth Dream Canada",
+      "start": "2025-01",
+      "end": "2025-02",
+      "description": "[PLACEHOLDER]",
+      "tags": ["Tutoring"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "socialchangemakers",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "Website Designer",
+      "org": "SocialChangemakers",
+      "start": "2025-01",
+      "end": "2025-02",
+      "description": "[PLACEHOLDER]",
+      "tags": ["Web Design"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "burlingtongreen",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "Youth Environmental Activist",
+      "org": "BurlingtonGreen Environmental Association",
+      "start": "2022-07",
+      "end": "2025-09",
+      "description": "Led campaigns that increased engagement by 20+, took part in 10+ cleanups and Nurdle Hunts that reached 100+ people and recycled 500+ pounds of waste, and produced digital media for @bgyouthnetwork. Secured organizational funding through community pitches. Received a 2025 Ontario Volunteer Service Award (Youth).",
+      "tags": ["Environment", "Community", "Digital Media"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "hamilton-fringe",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "Box Office, Usher & Accessibility Volunteer",
+      "org": "Hamilton Fringe Festival & Theatre Aquarius",
+      "start": "2023-07",
+      "end": "2024-08",
+      "description": "Put accessibility measures in place for 50+ weekly attendees, managed front-of-house logistics and $500+ in ticket revenue, and introduced QR-coded audience surveys (20+ responses).",
+      "tags": ["Accessibility", "Operations"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "greenpeace",
+      "type": "experience",
+      "category": "volunteer",
+      "title": "Event Logistics Coordinator Volunteer",
+      "org": "Greenpeace",
+      "start": "2022-07",
+      "end": "2023-08",
+      "description": "Volunteered on event logistics (2022) and joined the Greenpeace Sticker Blitz campaign (Jul–Aug 2023).",
+      "tags": ["Environment", "Logistics"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "llcc-critics-writer",
+      "type": "experience",
+      "category": "extracurricular",
+      "title": "Postering & Critics Writer",
+      "org": "LLCC Club, Abbey Park High School",
+      "start": "2022-09",
+      "end": "2023-01",
+      "description": "Made posters and wrote reviews, including a review of the play Clue (Jonathan Lynn and Sandy Rustin) that analyzed how acting, set design, and lighting combine into an immersive production. Also a Chess Club member.",
+      "tags": ["Writing"],
+      "links": [],
+      "media": []
+    },
+
+    {
+      "id": "uwaterloo-mte",
+      "type": "education",
+      "title": "Bachelor of Applied Science, Mechatronics Engineering",
+      "org": "University of Waterloo",
+      "start": "2026-09",
+      "end": "2031-06",
+      "description": "Co-op program.",
+      "highlights": ["[PLACEHOLDER] Relevant coursework"],
+      "tags": ["Mechatronics", "Co-op"],
+      "featured": true,
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "abbey-park-hs",
+      "type": "education",
+      "title": "High School Diploma (OSSD), ICT SHSM",
+      "org": "Abbey Park High School",
+      "start": "2022-09",
+      "end": "2026-06",
+      "description": "Earned the OSSD with an ICT Specialist High Skills Major (2024–2026), which included CAD (GD&T, FEA) and 3D printing with Inventor, AutoCAD, and SolidWorks.",
+      "highlights": ["Honors Student 2022–2025", "15+ national math, computing & science contests", "Physics Club (Executive)", "STEM Fellowship (Founder)", "Engineering Club", "Computer Science Club", "Math Society", "Tutoring Club"],
+      "tags": [],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "spirit-of-math",
+      "type": "education",
+      "title": "Math Enrichment Program",
+      "org": "Spirit of Math Schools",
+      "start": "2016-09",
+      "end": "2025-06",
+      "description": "After-school enrichment program of advanced math classes focused on problem-solving, collaboration, and critical thinking.",
+      "highlights": [],
+      "tags": [],
+      "links": [],
+      "media": []
+    },
+
+    {
+      "id": "logo-for-robots",
+      "type": "project",
+      "title": "Logo for Robots",
+      "org": "Kiroween 2026 Hackathon (Resurrection category)",
+      "start": "2026-12",
+      "end": "2026-12",
+      "description": "A web app that brings back the 1960s Logo turtle, with AI, to teach children robot navigation through simulated robot programming.",
+      "details": "Built with the Kiro IDE and CLI using AI-assisted development and entered in the Kiroween 2026 hackathon's Resurrection category. Kids write short move/turn programs, watch a simulated robot follow them through challenge levels, and learn the basics of how real robots navigate.",
+      "tags": ["Robotics", "Education", "Web App", "AI-Assisted Dev", "Hackathon"],
+      "featured": true,
+      "links": [{ "label": "Repo", "url": "https://github.com/PA-101/logo-for-robots" }],
+      "media": [
+        { "type": "video", "src": "assets/projects/logo-for-robots-demo.mp4", "poster": "assets/projects/logo-for-robots-demo-poster.webp", "alt": "Logo for Robots walkthrough: writing programs and solving challenge levels", "role": "hero" }
+      ]
+    },
+    {
+      "id": "budget-coach",
+      "type": "project",
+      "title": "Budget Coach",
+      "org": "Team of 4",
+      "start": "2026-11",
+      "end": "2026-11",
+      "description": "A VEX IQ table-tennis ball launching robot. I designed its windmill ball-feeding mechanism and wrote the randomizer function and the joystick-driven wheel-speed algorithm.",
+      "details": "Built with a team of four using a VEX IQ robot and VEX IDE. On the mechanical side, I came up with the windmill mechanism used in the ball-feeding stage. On the software side, I wrote the randomizer function and the algorithm that calculates wheel speed from the controller's joystick input, with a safeguard threshold of 100 units.",
+      "tags": ["Robotics", "VEX IQ", "Mechanical Design", "Controls"],
+      "links": [],
+      "media": [
+        { "type": "image", "src": "assets/projects/budget-coach.webp", "alt": "Budget Coach VEX IQ launcher robot on a table-tennis table", "role": "hero" },
+        { "type": "video", "src": "assets/projects/budget-coach-demo.mp4", "poster": "assets/projects/budget-coach-demo-poster.webp", "alt": "Budget Coach launching a ball", "role": "gallery" }
+      ]
+    },
+    {
+      "id": "omnicart",
+      "type": "project",
+      "title": "OmniCart",
+      "org": "Brock Solutions Airport Innovation Challenge (UWaterloo IDEAs Clinic)",
+      "start": "2026-11",
+      "end": "2026-11",
+      "description": "An airport baggage-sorting simulation in Python/Pygame: bags are ranked by gate frequency (Zipf's law) and loaded into carts that deliver to 20 gates across 4 terminals. Built with a team of 3 and pitched to Brock Solutions.",
+      "details": "I implemented shortest-path routing between terminals and designed the cart dispatch rules, including merging leftover partial carts into fewer, fuller ones. I also built a 100-flight CSV dataset to drive a live dashboard. We used generative AI for rapid prototyping, then tested and debugged the results, for example fixing a startup issue where the simulation looked frozen until the first cart filled.",
+      "tags": ["Python", "Pygame", "Simulation", "Algorithms", "Hackathon"],
+      "featured": true,
+      "links": [{ "label": "Repo", "url": "https://github.com/PA-101/BHS-Subsystem" }],
+      "media": []
+    },
+    {
+      "id": "cld-plotter",
+      "type": "project",
+      "title": "Continuous Line Drawing (CLD) Plotter",
+      "start": "2026-05",
+      "end": "2026-06",
+      "description": "An assistive, CNC-style drawing machine that turns analog dual-axis joystick input into real-time 2D marker movement, with a custom L293D H-bridge stepper interface and a 3D-printed pulley assembly.",
+      "details": "A dual-axis mechanical shifting framework coordinates an independent pen carriage and a moving bed, which splits horizontal and vertical motion and spreads the machine's weight. I modelled and 3D-printed a custom CAD pulley assembly and designed a stepper-motor control interface using L293D dual H-bridge circuitry to manage bidirectional current. On the firmware side, an Arduino Uno reads the joystick voltages with a 250–650 dead zone so the machine doesn't drift when idle, and an eight-step half-stepping sequence with a 3 ms step delay gives optimal torque while pulling the strings smoothly without stalling.",
+      "tags": ["Embedded", "Arduino", "Stepper Motors", "Firmware", "Robotics", "CAD"],
+      "featured": true,
+      "links": [],
+      "media": [
+        { "type": "video", "src": "assets/projects/cld-plotter-demo.mp4", "poster": "assets/projects/cld-plotter-demo-poster.webp", "alt": "CLD plotter drawing a continuous line from joystick input", "role": "hero" },
+        { "type": "image", "src": "assets/projects/cld-plotter.webp", "alt": "CLD plotter frame with green 3D-printed parts, stepper motors and wiring", "role": "gallery" }
+      ]
+    },
+    {
+      "id": "utsri-hydro-turbine",
+      "type": "project",
+      "title": "Storm-Drain Archimedes-Screw Hydro-Turbine",
+      "org": "UTSRI High School Case Competition (University of Toronto)",
+      "start": "2025-11",
+      "end": "2025-11",
+      "description": "Led my two-person team in designing an Archimedes-screw turbine that harvests energy from urban storm-drain runoff without compromising flood drainage, and pitched the physics behind it at the competition.",
+      "details": "The design uses a downstream mounting configuration paired with an integrated filtration module, which prevents debris buildup and keeps water flowing during heavy storms. It's a decentralized way to harvest kinetic energy from urban runoff while keeping the infrastructure reliable and flood-proof.",
+      "tags": ["Research", "Mechanical Design", "Renewable Energy"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "thrivehub",
+      "type": "project",
+      "title": "ThriveHub",
+      "org": "RecessHacks",
+      "start": "2025-08",
+      "end": "2025-08",
+      "description": "A Streamlit website that helps teens build independence, with AI recipe generation from available ingredients, finance management, and an anxiety co-pilot. I built the recipes feature.",
+      "tags": ["Python", "Streamlit", "AI", "Hackathon"],
+      "links": [{ "label": "Repo", "url": "https://github.com/PA-101/ThriveHub" }],
+      "media": []
+    },
+    {
+      "id": "phantombot",
+      "type": "project",
+      "title": "PhantomBot",
+      "start": "2025-05",
+      "end": "2025-06",
+      "description": "A voice-controlled RC car: I replaced the joystick with voice commands plus a synonym library, so the car responds to intent (\"accelerate\", \"bolt\", \"scoot\") rather than exact keywords.",
+      "details": "PhantomBot reimagines the remote-controlled car. The joystick is replaced with voice-command control, backed by a synonym-library integration so it doesn't just follow fixed orders but understands intent. Whether you say \"accelerate\", \"bolt\", or \"scoot\", PhantomBot interprets the command and moves.",
+      "tags": ["Robotics", "Voice Control", "NLP"],
+      "featured": true,
+      "links": [],
+      "media": [
+        { "type": "video", "src": "assets/projects/phantombot-demo.mp4", "poster": "assets/projects/phantombot-demo-poster.webp", "alt": "PhantomBot demo: the robot car responding to spoken commands", "role": "hero" },
+        { "type": "image", "src": "assets/projects/phantombot.webp", "alt": "PhantomBot logo", "role": "gallery" }
+      ]
+    },
+    {
+      "id": "cropguardai",
+      "type": "project",
+      "title": "CropGuardAI",
+      "start": "2025-05",
+      "end": "2025-05",
+      "description": "Crop-disease detection running on a Raspberry Pi with the Moondream2 vision model via Ollama. I found the model, researched storage, and ran the needs analysis.",
+      "tags": ["AI", "Raspberry Pi", "Computer Vision", "Hackathon"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "kinetipillar",
+      "type": "project",
+      "title": "KinetiPillar",
+      "start": "2025-01",
+      "end": "2025-02",
+      "description": "A cam-driven kinetic model with 20+ components, designed in Autodesk Inventor using cams, control rods, and careful unit conversions, and finished as a 3D-printable model with a glossy rendered texture.",
+      "tags": ["CAD", "Autodesk Inventor", "3D Printing", "Mechanical Design"],
+      "links": [],
+      "media": [
+        { "type": "video", "src": "assets/projects/kinetipillar-demo.mp4", "poster": "assets/projects/kinetipillar-demo-poster.webp", "alt": "Rendered animation of the KinetiPillar cam mechanism", "role": "hero" },
+        { "type": "image", "src": "assets/projects/kinetipillar.webp", "alt": "KinetiPillar caterpillar artwork", "role": "gallery" }
+      ]
+    },
+    {
+      "id": "healthsphere",
+      "type": "project",
+      "title": "HealthSphere",
+      "org": "Hack the Ridge",
+      "start": "2024-12",
+      "end": "2024-12",
+      "description": "A medical app for global healthcare accessibility, built in Swift with a team of 4 at the Hack the Ridge hackathon.",
+      "tags": ["Swift", "Mobile", "Hackathon", "Healthcare"],
+      "links": [],
+      "media": [
+        { "type": "image", "src": "assets/projects/healthsphere.webp", "alt": "HealthSphere app logo", "role": "hero" }
+      ]
+    },
+    {
+      "id": "growtronix",
+      "type": "project",
+      "title": "Growtronix",
+      "org": "Abbey Park Machine Challenge (APMC)",
+      "award": "1st Place, Hardware",
+      "start": "2024-02",
+      "end": "2024-03",
+      "description": "A closed-loop automated greenhouse: signal processing turns soil-moisture readings into servo-driven, demand-based watering. Won 1st place in the hardware category at APMC.",
+      "tags": ["Embedded", "Sensors", "Signal Processing", "Automation", "Hardware"],
+      "featured": true,
+      "links": [],
+      "media": [
+        { "type": "video", "src": "assets/projects/growtronix-demo.mp4", "poster": "assets/projects/growtronix-demo-poster.webp", "alt": "Growtronix greenhouse demo video", "role": "hero" }
+      ]
+    },
+
+    {
+      "id": "dcla-2026",
+      "type": "certification",
+      "kind": "award",
+      "title": "Digital Citizenship Leadership Award (DCLA)",
+      "issuer": "STEM Fellowship · Cisco Networking Academy",
+      "date": "2026-09",
+      "description": "Recognized for exemplary digital leadership, community service, and impact as a STEM Fellowship Chapter President, under the Honourary Patronage of the Lieutenant Governors of Ontario and Alberta.",
+      "tags": ["Leadership", "Ethics"],
+      "featured": true,
+      "links": [],
+      "media": [
+        { "type": "image", "src": "assets/certificates/dcla-2026.webp", "alt": "Digital Citizenship Leadership Award certificate of achievement", "role": "certificate" }
+      ]
+    },
+    {
+      "id": "ideas-clinic-airport-2026",
+      "type": "certification",
+      "kind": "certification",
+      "title": "2026 IDEAs Clinic Airport Innovation Challenge",
+      "issuer": "University of Waterloo IDEAs Clinic · Brock Solutions",
+      "date": "2026-11",
+      "description": "Certificate of completion for the challenge where my team built OmniCart, an airport baggage-sorting simulation.",
+      "tags": ["Hackathon", "Simulation"],
+      "links": [{ "label": "OmniCart repo", "url": "https://github.com/PA-101/BHS-Subsystem" }],
+      "media": [
+        { "type": "image", "src": "assets/certificates/ideas-clinic-airport-challenge-2026.webp", "alt": "Certificate of completion, 2026 IDEAs Clinic Airport Innovation Challenge", "role": "certificate" }
+      ]
+    },
+    {
+      "id": "caypt-silver",
+      "type": "certification",
+      "kind": "award",
+      "title": "Domestic Silver Medal",
+      "issuer": "Canadian Young Physicists' Tournament (CAYPT)",
+      "date": "2026-01",
+      "description": "Won silver with Team Schrödinger's Cats, a five-member team, at a national physics tournament focused on theoretical modelling and experimental validation of complex physical phenomena.",
+      "tags": ["Physics", "Teamwork"],
+      "featured": true,
+      "links": [],
+      "media": [
+        { "type": "image", "src": "assets/certificates/caypt-2026-silver.webp", "alt": "CAYPT 2026 certificate of achievement, silver award", "role": "certificate" }
+      ]
+    },
+    {
+      "id": "ontario-volunteer-service-award",
+      "type": "certification",
+      "kind": "award",
+      "title": "Ontario Volunteer Service Award (Youth)",
+      "issuer": "Government of Ontario, presented by MPP Stephen Crawford",
+      "date": "2025-09",
+      "description": "2025 Ontario Volunteer Service Award (Youth), recognizing my volunteer work with the BurlingtonGreen Environmental Association.",
+      "tags": ["Community", "Environment"],
+      "links": [],
+      "media": [
+        { "type": "image", "src": "assets/certificates/ontario-volunteer-service-award-2025.webp", "alt": "2025 Ontario Volunteer Service Award certificate", "role": "certificate" }
+      ]
+    },
+    {
+      "id": "stem-viewpoint-1st",
+      "type": "certification",
+      "kind": "award",
+      "title": "Scholarly Viewpoint Challenge: 1st Place",
+      "issuer": "STEM Fellowship",
+      "date": "2025-08",
+      "description": "First place nationally for a peer-reviewed research article on autonomous robotic laboratories that can synthesize solid-state electrolytes. Publication in the STEM Fellowship Journal is pending.",
+      "tags": ["Research", "Autonomous Labs", "Materials Science"],
+      "featured": true,
+      "links": [],
+      "media": [
+        { "type": "image", "src": "assets/certificates/scholarly-viewpoint-2025-first.webp", "alt": "First-place certificate, 2025 STEM Fellowship Scholarly Viewpoint Challenge", "role": "certificate" }
+      ]
+    },
+    {
+      "id": "coursera-supervised-ml",
+      "type": "certification",
+      "kind": "certification",
+      "title": "Supervised Machine Learning: Regression and Classification",
+      "issuer": "DeepLearning.AI & Stanford Online (Coursera)",
+      "date": "2025-08",
+      "description": "Andrew Ng's course on building regression and classification models in Python.",
+      "tags": ["Machine Learning", "Python"],
+      "links": [{ "label": "Verify", "url": "https://coursera.org/verify/TKBUOLPC1EDQ" }],
+      "media": [
+        { "type": "image", "src": "assets/certificates/coursera-supervised-ml.webp", "alt": "Coursera certificate: Supervised Machine Learning: Regression and Classification", "role": "certificate" }
+      ]
+    },
+    {
+      "id": "coursera-numpy-pandas",
+      "type": "certification",
+      "kind": "certification",
+      "title": "NumPy, Matplotlib & Pandas: Data Science Prerequisites",
+      "issuer": "Packt (Coursera)",
+      "date": "2025-08",
+      "description": "Data-science foundations in Python: arrays, data frames, and plotting.",
+      "tags": ["Python", "Data Science"],
+      "links": [{ "label": "Verify", "url": "https://coursera.org/verify/56ANE2XQ8FXA" }],
+      "media": [
+        { "type": "image", "src": "assets/certificates/coursera-packt-numpy-pandas.webp", "alt": "Coursera certificate: NumPy, Matplotlib & Pandas: Data Science Prerequisites", "role": "certificate" }
+      ]
+    },
+    {
+      "id": "uoft-organic-chem",
+      "type": "certification",
+      "kind": "course",
+      "title": "University-Level Organic Chemistry Course",
+      "issuer": "STEM Fellowship · University of Toronto",
+      "date": "2025-08",
+      "description": "Advanced course on molecular structure, hybridization, and resonance.",
+      "tags": ["Chemistry"],
+      "links": [],
+      "media": [
+        { "type": "image", "src": "assets/certificates/organic-chemistry-course.webp", "alt": "Certificate of completion for the Atomic Adventures course", "role": "certificate" }
+      ]
+    },
+    {
+      "id": "workplace-safety-certs",
+      "type": "certification",
+      "kind": "certification",
+      "title": "Workplace, Safety & Accessibility Training",
+      "issuer": "Multiple providers",
+      "date": "2025-06",
+      "description": "Training completed between 2023 and 2025.",
+      "highlights": ["Standard First Aid & CPR-C (Apr 2025)", "WHMIS (Jun 2025)", "Worker Health & Safety Awareness in 4 Steps (Jun 2025)", "AODA Training (Jul 2023, Jun 2025)", "Box Office Training (Jul 2023)"],
+      "tags": ["Safety"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "spe-2025",
+      "type": "certification",
+      "kind": "certification",
+      "title": "Sector-Partnered Experience (SPE)",
+      "issuer": "[PLACEHOLDER]",
+      "date": "2025-04",
+      "description": "",
+      "tags": [],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "ice-2024",
+      "type": "certification",
+      "kind": "certification",
+      "title": "Innovation, Creativity & Entrepreneurship (ICE)",
+      "issuer": "[PLACEHOLDER]",
+      "date": "2024-12",
+      "description": "",
+      "tags": ["Entrepreneurship"],
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "mcmaster-leadership",
+      "type": "certification",
+      "kind": "certification",
+      "title": "Leadership Certification",
+      "issuer": "McMaster University",
+      "date": "2024-11",
+      "description": "",
+      "tags": ["Leadership"],
+      "links": [],
+      "media": []
+    }
+  ]
+}

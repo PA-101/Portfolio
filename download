@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------
+# Raw LinkedIn export data: NEVER commit these.
+# They contain private data (phone, email, birthday, logins,
+# search history, job applications, messages, connections).
+# ---------------------------------------------------------------
+*LinkedInDataExport*/
+*LinkedInDataExport*.zip
+*LinkedInDataExport*
+linkedin-export/
+# Raw media folders exported from LinkedIn / your phone (originals are huge)
+LinkedIn*/
+*.heic
+*.HEIC
+# Resume PDFs outside assets/resume (the full one has your phone number)
+/*.pdf
+Connections.csv
+messages.csv
+*.csv
+*.zip
+
+# ---------------------------------------------------------------
+# Oversized / raw / temporary media
+# Keep originals outside the repo; commit only web-ready versions.
+# ---------------------------------------------------------------
+assets/**/raw/
+assets/**/originals/
+temp/
+tmp/
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.psd
+*.ai
+*.blend
+*.ipt
+*.iam
+*.f3d
+*.stl
+*.step
+*.stp
+*_original.*
+*-uncompressed.*
+
+# ---------------------------------------------------------------
+# OS / editor noise
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

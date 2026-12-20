@@ -1,54 +1,54 @@
-# Media review
+# Media review (updated Dec 20, 2026)
 
-Generated from both LinkedIn exports (`Complete_LinkedInDataExport_12-19-2026` and `Basic_LinkedInDataExport_12-18-2026.Pt1`).
-The two exports have identical profile data; the Basic one is a subset of the Complete one.
+Sources: LinkedIn exports (Dec 18–19, 2026), the `LinkedIn Dec 20 2026` media folder, and `101_Pranav_Anand_Resume.pdf`.
 
-## Summary
+## Media now on the site
 
-**Neither export contains any image, video, or certificate files.** LinkedIn lists media only as signed CDN links in `Rich_Media.csv`, and those links:
+| Original file | Web file | Used on |
+|---|---|---|
+| LinkedIn_profile_photo_edited.jpg | assets/profile/headshot.jpg | About Me avatar + social preview image |
+| CGI.png | assets/graphics/cgi-coop.webp | Experience: CGI co-op |
+| Logo for Robots - Kiroween 2026 (Resurrection).mp4 (9.2 MB) | assets/projects/logo-for-robots-demo.mp4 (9.3 MB, unchanged quality) | Project: Logo for Robots |
+| BudgetCoach.HEIC + BudgetCoachVideo.mp4 (14.9 MB) | budget-coach.webp + budget-coach-demo.mp4 (0.5 MB) | Project: Budget Coach |
+| CLD.jpeg + CLD Demo Vid.mp4 (145 MB) | cld-plotter.webp + cld-plotter-demo.mp4 (5.4 MB, 720p) | Project: CLD Plotter |
+| Phantombot.jpeg + Phantom Bot (1).mp4 (379 MB) | phantombot.webp + phantombot-demo.mp4 (7.5 MB, 720p) | Project: PhantomBot |
+| KinetiPillar.jpeg + KinetiPillar Video.mp4 (12 MB) | kinetipillar.webp + kinetipillar-demo.mp4 (1.5 MB) | Project: KinetiPillar |
+| Growtronix.mov (40 MB) | growtronix-demo.mp4 (4.7 MB, converted from .mov) | Project: Growtronix |
+| HealthSphere.jpeg | assets/projects/healthsphere.webp | Project: HealthSphere |
+| DCLA.png | assets/certificates/dcla-2026.webp | Award: DCLA |
+| PA_CaYPT 2026 Certificate_signed.jpg | caypt-2026-silver.webp | Award: CAYPT silver |
+| SVC 2025 - First.jpg | scholarly-viewpoint-2025-first.webp | Award: Scholarly Viewpoint 1st |
+| Governor Award BurlingtonGreen.jpeg | ontario-volunteer-service-award-2025.webp | Award: Ontario Volunteer Service Award |
+| Coursera ML specialization1.jpg | coursera-packt-numpy-pandas.webp | Cert: NumPy, Matplotlib & Pandas (verify link added) |
+| CourseraML Specialization2.jpg | coursera-supervised-ml.webp | Cert: Supervised ML (verify link added) |
+| Organic Chem @ UofT.jpg | organic-chemistry-course.webp | Course: Organic Chemistry |
+| Brock Solutions Hackathon.pdf | ideas-clinic-airport-challenge-2026.webp | Cert: IDEAs Clinic Airport Innovation Challenge |
+| RecessHacks ThriveHub_ https___github.pdf | (text only) | Repo links for ThriveHub, OmniCart, Logo for Robots |
 
-- could not be downloaded here (the host is blocked from this workspace), and
-- carry access tokens that expire in early January 2027, so they aren't safe or durable to put in the site.
+Every video has an auto-generated poster frame (`*-poster.webp`). Total `assets/` size is about 29 MB, down from about 580 MB of originals.
 
-So every `media` array in `data/portfolio.json` is empty except the headshot slot, and the site shows clean generated covers and icons until you add real files. **Nothing was mapped by guesswork.**
+## Not used
 
-## Files the site already expects
+- **GrowTronix.jpeg**: only 160×90 px, so it would look blurry. The video's poster frame is used instead.
+- The LinkedIn CDN links in `Rich_Media.csv` have been superseded by the files above.
 
-| Slot | Expected path | Source in export | Status |
+## Still missing (hidden on the live site until filled)
+
+- **Resume PDF**: needs a version without your phone number before it goes public.
+- **Media**: OmniCart, ThriveHub, CropGuardAI, Storm-Drain Turbine (UTSRI).
+- **Descriptions**: Project Bloom, BetterMind Labs, Youth Dream Canada, SocialChangemakers.
+- **Issuers**: Sector-Partnered Experience (SPE), Innovation, Creativity & Entrepreneurship (ICE).
+- **UWaterloo coursework.**
+
+## Where sources disagreed (resume used unless a certificate says otherwise)
+
+| Item | LinkedIn | Resume / certificate | Site uses |
 |---|---|---|---|
-| About Me avatar | `assets/profile/headshot.jpg` | Profile photo uploaded Dec 18, 2026 | **Missing**: save your LinkedIn profile photo here (square, ≥400×400, under 300 KB). Initials show until then. |
-| About Me hero banner (optional) | `assets/graphics/profile-banner.jpg` | Profile background photos uploaded Dec 18, 2026 (×2) | **Not wired**: add the file, then add `{ "type": "image", "src": "assets/graphics/profile-banner.jpg", "alt": "...", "role": "hero" }` to `profile.media`. |
-| Resume button | `assets/resume/<name>.pdf` | not in export | **Missing**: drop in your PDF and set the Resume link `url`. |
-
-## Unmatched uploads (need you to identify)
-
-These uploads are attached somewhere on your LinkedIn profile (Featured, Projects, or Honors sections), but the export doesn't say which item they belong to. Download each one from your profile, put it in the folder shown, and add it to the right entry's `media` array.
-
-| Upload date (GMT) | Kind | Count | Entries dated nearby (**unconfirmed**, only a hint) | Suggested folder |
-|---|---|---|---|---|
-| Dec 5, 2026 | Feed photo (CGI co-op announcement post) | 1 | `cgi-coop-2027` | `assets/graphics/` |
-| Sep 1, 2026 | Profile photos | 4 | `dcla-2026` (Sep 2026) | `assets/certificates/` or `assets/projects/` |
-| Jul 22, 2026 | Profile photo | 1 | none | review |
-| Jun 21, 2026 | Profile photo | 1 | `cld-plotter` (May–Jun 2026) | `assets/projects/` |
-| May 7, 2026 | Profile photos | 6 | `cld-plotter` (May–Jun 2026) | `assets/projects/` |
-| May 1, 2026 / Apr 30, 2026 | Document covers (PDF/slide uploads) | 10 | none | `assets/certificates/` if they're certificates |
-| May 1, 2026 / Apr 27, 2026 | Profile photos | 4 | none | review |
-| Jul 11–26, 2025 | Profile photos | 7 | `stem-viewpoint-1st`, `uoft-organic-chem`, `basl-marketing` (Jul–Aug 2025) | review |
-| Jul 6, 2025 | Feed photos (BetterMind Labs promo post) | 3 | `bettermind-labs` | `assets/graphics/` |
-| Mar 14, 2025 | Profile photos | 2 | `kinetipillar` (Jan–Feb 2025) | `assets/projects/` |
-
-## Placeholders left in `data/portfolio.json`
-
-The site hides these on the live page (`meta.showPlaceholders: false`) and lists each one as a console warning.
-
-- **Links:** LinkedIn URL, GitHub URL, email, resume PDF path (none are in the export).
-- **Descriptions:** Powered By ARC, BetterMind Labs, Hamilton Fringe Festival, Greenpeace (blank on LinkedIn).
-- **Issuers:** DCLA, National STEM Scholarly Viewpoint Challenge, AI & ML Specializations (not named in the export).
-- **Verification links:** all five certifications and awards.
-- **UWaterloo coursework/highlights.**
-
-## Deliberately excluded from the site
-
-Birth date, phone number, email address, postal code, street-level location, logins, security challenges, search queries, job applications and saved answers, invitations, ads/targeting data, inference files, reactions/votes/comments, learning-coach messages, and identity-verification data. None of it was copied into the site.
-
-Skills left off the curated skill groups (still on LinkedIn; add any back in `skills`): Engineering, Ethics, Presentation Skills, Writing, Information Technology Infrastructure, Collaborative Problem Solving, Analytical Skills, File Management, Timeline Management, Project Coordination, Phone Etiquette, Critical Thinking, Color Management, Aesthetics, Attention to Detail, Accuracy, Time Management, Administration, Teamwork, Marketing, Entrepreneurship, Simplifying the Complex, Creativity and Innovation, Tracking Budget Expenses, Mathematics Education, Physics, Chemistry, Organization Skills, Mathematics, Teaching, Education, Communication, Leadership, Problem Solving.
+| CGI title | AI & Automation Developer | AI Developer | AI Developer (Co-op) |
+| BASL title | Marketing Specialist | Automation Marketer | Automation Marketer |
+| PoweredByARC dates | Aug 2025 | Jul 2025 | Jul–Aug 2025 |
+| UWaterloo end | Apr 2031 | Jun 2031 | Jun 2031 |
+| Spirit of Math start | Sep 2017 | Sep 2016 | Sep 2016 |
+| Ontario Volunteer Service Award | (not listed) | Resume: 2024 · Certificate: Sep 9, 2025, "2025 … Youth" | Sep 2025 (certificate) |
+| Budget Coach date | (not listed) | (no date) | Nov 2026, from the photo's metadata |
+| Organic Chemistry certificate | "UofT Organic Chemistry (STEM Fellowship)" | Certificate names the "Atomic Adventures" course | Kept your title; alt text names the certificate |
