@@ -1,2 +1,0 @@
-# Portfolio
-AI Assisted
