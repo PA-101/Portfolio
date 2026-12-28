@@ -1,0 +1,57 @@
+# Watches the drop-here folder. Anything you put in it becomes a card on your site.
+name: Add to portfolio
+
+on:
+  push:
+    branches: [main]
+    paths: ['drop-here/**']
+  workflow_dispatch:            # adds a "Run workflow" button, in case you want to retry
+
+permissions:
+  contents: write               # save the new card
+  pages: write                  # republish the site
+
+concurrency:
+  group: add-to-portfolio       # one at a time, so two uploads never clash
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils ffmpeg
+          pip install --quiet --break-system-packages pillow pillow-heif
+
+      - name: Turn files into cards
+        id: cards
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 tools/add_to_portfolio.py
+
+      - name: Save
+        run: |
+          git config user.name "portfolio-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Update portfolio from drop-here"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Republish the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+
+      - name: Tell me if something needs a look
+        if: steps.cards.outputs.problems != '0'
+        run: |
+          echo "::error::Some files were not added. Open the Summary of this run to see why."
+          exit 1
